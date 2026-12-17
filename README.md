@@ -1,5 +1,7 @@
 # SILES ISLAND
 
+> **Für Claude (beide Accounts):** Regeln, Entwicklungsstand und „Zuletzt gemacht“ stehen in [WICHTIG.md](WICHTIG.md) – vor jeder Arbeit lesen, danach ergänzen.
+
 Survival-Spiel im Browser: Siles wacht auf einer Insel auf, sammelt, baut und zähmt Dinos.
 
 | Ordner | Inhalt |
