@@ -4,17 +4,19 @@
 
 Survival-Spiel im Browser: Siles wacht auf einer Insel auf, sammelt, baut und zähmt Dinos.
 
+Gleiche 10 Ordner bei allen Spielen von Silescrow – leere Ordner enthalten nur eine LIESMICH.md.
+
 | Ordner | Inhalt |
 |---|---|
-| `01. Charakter` | Siles (Bilder und 3D-Modelle mit Animationen) |
-| `02. Dinos` | Raptor, Pachy, Sattel |
-| `03. Waffen Werkzeuge` | Werkzeuge und Waffen (3D-Modell, Bild, Icon) |
-| `04. Essen` | Fleisch roh und gebraten |
-| `05. Natur` | Bäume, Büsche, Felsen, Erz, Kristall, Vulkan, Boden-Texturen |
-| `06. Bauteile` | Haus, Zaun, Tor, Floß; `Alt/` (alte Strohteile), `Geplant/` |
-| `07. Einrichtung` | Bett, Lagerfeuer, Werkbank, Todes-Rucksack |
-| `08. Musik` | Hauptmenü, Tag, Nacht, Kampf; `Ungenutzt/` |
-| `09. Hauptmenü` | Logo, Cover, Hauptmenü, Ladebildschirm (mit Entwürfen und Varianten) |
+| `01. Hauptmenü und App` | Logo, Cover, Hauptmenü, Ladebildschirm (mit Entwürfen und Varianten) |
+| `02. Spielplan und Texte` | noch leer |
+| `03. 3D Modelle` | `Charakter/` (Siles mit Animationen), `Dinos/`, `Waffen Werkzeuge/`, `Essen/`, `Natur/`, `Bauteile/` (mit `Geplant/`), `Einrichtung/` – je Modell mit Bild bzw. Icon |
+| `04. Figuren` | Bilder von Siles und Charakter-Übersichten |
+| `05. Bilder und Grafiken` | noch leer |
+| `06. Icons und Symbole` | noch leer (Icons liegen bei ihren Modellen in `03. 3D Modelle`) |
+| `07. Musik` | Hauptmenü, Tag, Nacht, Kampf |
+| `08. Geräusche und Stimmen` | noch leer |
+| `09. Alt und Reserve` | `Bauteile alt/` (alte Strohteile), `Musik ungenutzt/` |
 | `10. Alle Versionen` | nur die neueste Version (`Siles Island v2.9`); jede neue Version kommt dazu |
 
 Zum Spielen reicht die Datei in `10. Alle Versionen`.
