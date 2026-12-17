@@ -17,6 +17,6 @@ Gleiche 10 Ordner bei allen Spielen von Silescrow – leere Ordner enthalten nur
 | `07. Musik` | Hauptmenü, Tag, Nacht, Kampf |
 | `08. Geräusche und Stimmen` | noch leer |
 | `09. Alt und Reserve` | `Bauteile alt/` (alte Strohteile), `Musik ungenutzt/` |
-| `10. Alle Versionen` | nur die neueste Version (`Siles Island v2.9`); jede neue Version kommt dazu |
+| `10. Alle Versionen` | nur die neueste Version (`Siles Island v2.9`); bei jedem Update die neue Version hochladen und die vorige löschen |
 
 Zum Spielen reicht die Datei in `10. Alle Versionen`.
